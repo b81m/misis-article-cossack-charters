@@ -23,3 +23,6 @@ dist/
 *~
 .idea/
 .vscode/
+
+# Article figures are PDF vector graphics and must be tracked
+!figures/*.pdf
